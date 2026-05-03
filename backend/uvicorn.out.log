@@ -1,0 +1,12 @@
+INFO:     127.0.0.1:58408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54366 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54366 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49989 - "POST /api/admin/documents/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:54771 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62520 - "POST /api/auth/login HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:64372 - "POST /api/auth/bootstrap HTTP/1.1" 201 Created
+INFO:     127.0.0.1:56848 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64460 - "POST /api/admin/documents/upload HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:52280 - "GET /api/admin/documents HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:62681 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57236 - "GET /docs HTTP/1.1" 200 OK
